@@ -89,6 +89,15 @@ chmod +x install.sh
 ./install.sh
 ```
 
+### Step 7 — Start HWBlackHole Tool
+
+Run:
+
+```bash
+python3 HWBlackHole.py
+```
+
+
 The installer automatically:
 
 1. Detects the Linux environment.
@@ -193,14 +202,6 @@ Run:
 
 ```bash
 ./install.sh
-```
-
-**Run HWBlackHole Tool**
-
-Run:
-
-```bash
-python3 HWBlackHole.py
 ```
 
 **Tor connection problem**
