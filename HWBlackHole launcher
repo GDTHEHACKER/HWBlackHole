@@ -1,0 +1,12 @@
+
+#!/usr/bin/env bash
+
+APP_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+
+if [[ ! -x "$APP_DIR/.venv/bin/python" ]]; then
+    echo "[!] HW BlackHole is not installed."
+    echo "[*] Run ./install.sh first."
+    exit 1
+fi
+
+exec "$APP_DIR/.venv/bin/python" "$APP_DIR/HWBlackHole.py" "$@"
