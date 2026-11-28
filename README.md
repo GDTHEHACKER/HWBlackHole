@@ -2,7 +2,7 @@
 # 🕳️ HW BlackHole
 
 <p align="center">
-  <img src="logo.svg" width="480" alt="HW BlackHole Logo">
+  <img src="screen2_menu.png" width="480" alt="HW BlackHole Logo">
 </p>
 
 <h3 align="center">Anonymous Terminal Chat Over Tor</h3>
