@@ -195,6 +195,14 @@ Run:
 ./install.sh
 ```
 
+**Run HWBlackHole Tool**
+
+Run:
+
+```bash
+python3 HWBlackHole.py
+```
+
 **Tor connection problem**
 
 Check your internet connection and Tor installation.
