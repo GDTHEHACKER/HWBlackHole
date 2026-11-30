@@ -162,7 +162,14 @@ def ask(label, secret=False):
 def msg(text, color=GREEN):
     center(text, c(text, color))
 
-
+def parse_proxy(text):
+    """Accepts 'host:port' or just 'port' (host defaults to 127.0.0.1)."""
+    text = text.strip()
+    host, port = text.rsplit(":", 1) if ":" in text else ("127.0.0.1", text)
+    if not port.isdigit() or not 1 <= int(port) <= 65535:
+        raise ValueError("Proxy must be: auto, a port (e.g. 9050) or host:port")
+    return (host or "127.0.0.1"), int(port)
+ 
 def pause():
     print()
     try:
@@ -361,8 +368,8 @@ def join_room(nick):
             tor.start()
             host, port = "127.0.0.1", tor.socks_port
         else:
-            host, port = proxy.rsplit(":", 1)
-            port = int(port)
+            host, port = parse_proxy(proxy)
+   
         info("Connecting through Tor...")
         sock = socks.socksocket()
         sock.set_proxy(socks.SOCKS5, host, port, rdns=True)
